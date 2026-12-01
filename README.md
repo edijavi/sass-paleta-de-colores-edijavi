@@ -33,3 +33,8 @@ Tienes a disposición el siguiente fragmento de código HTML para generarla _car
   </dl>
 </div>
 ```
+
+## Compilar Sass
+
+Instala las dependencias con `pnpm install --frozen-lockfile`.
+Ejecuta `pnpm build` para compilar el CSS o `pnpm dev` para recompilar al guardar.
